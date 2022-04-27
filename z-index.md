@@ -1,2 +1,2 @@
-toast: 9999
-modal: 10000
+toast: 9999  
+dialog: 10000
